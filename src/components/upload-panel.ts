@@ -11,7 +11,7 @@ export function renderUploadPanel(host: HTMLElement, options: UploadPanelOptions
     <section class="panel upload-panel" aria-labelledby="upload-title">
       <div class="eyebrow">Static • private • WASM-assisted</div>
       <h1 id="upload-title">Turn pixels into portable SVG metal.</h1>
-      <p class="lede">Drop in a PNG or JPEG. Vector Forge traces it locally in your browser, shows the result, and never ships your image to a server.</p>
+      <p class="lede">Drop in a PNG or JPEG. Vectorize traces it locally in your browser, shows the result, and never ships your image to a server.</p>
       <label class="drop-zone" for="image-upload" data-state="${options.state}">
         <span class="drop-glyph" aria-hidden="true">◇</span>
         <span class="drop-title">Choose an image</span>

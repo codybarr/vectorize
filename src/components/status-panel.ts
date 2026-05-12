@@ -6,7 +6,7 @@ export function renderStatusPanel(host: HTMLElement, session: ConversionSession)
     <section class="panel status-panel" aria-labelledby="status-title">
       <div class="status-orb" data-state="${session.state}" aria-hidden="true"></div>
       <div>
-        <p class="eyebrow">Forge status</p>
+        <p class="eyebrow">Vectorize status</p>
         <h2 id="status-title">${status.title}</h2>
         <p class="status-message" role="status" aria-live="polite">${status.message}</p>
         ${session.currentResult?.durationMs ? `<p class="metric">Completed in ${session.currentResult.durationMs}ms</p>` : ''}

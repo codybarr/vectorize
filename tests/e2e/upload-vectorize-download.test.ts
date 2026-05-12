@@ -12,6 +12,6 @@ describe('browser workflow contract: upload → vector preview → download', ()
   test('safe SVG output can be validated before preview and download', () => {
     const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path fill="#ff5c1a" d="M0 0h10v10h-10z"/></svg>';
     expect(validateSvgText(svg).ok).toBe(true);
-    expect(svgFileNameFromSource('Forge Sample.PNG')).toBe('forge-sample.svg');
+    expect(svgFileNameFromSource('Vectorize Sample.PNG')).toBe('vectorize-sample.svg');
   });
 });

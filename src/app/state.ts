@@ -66,7 +66,7 @@ export function reduceSession(session: ConversionSession, action: ConversionActi
       return {
         state: 'validating_upload',
         requestId: action.requestId,
-        message: 'Inspecting your image before the forge heats up…',
+        message: 'Inspecting your image before vectorization begins…',
       };
     case 'UPLOAD_ACCEPTED':
       return {
@@ -118,6 +118,6 @@ export function reduceSession(session: ConversionSession, action: ConversionActi
         message: undefined,
       };
     case 'DOWNLOADED':
-      return { ...session, state: 'downloaded', message: 'SVG downloaded. The forge approves.' };
+      return { ...session, state: 'downloaded', message: 'SVG downloaded. Vectorize approves.' };
   }
 }

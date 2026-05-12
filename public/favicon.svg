@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Vectorize favicon">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#19130d"/>
+      <stop offset="0.54" stop-color="#0e1113"/>
+      <stop offset="1" stop-color="#17120f"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="13" y1="14" x2="50" y2="51" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5bd41"/>
+      <stop offset="0.62" stop-color="#ff5c1a"/>
+      <stop offset="1" stop-color="#76e6ff"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <path d="M8 49.5h48" stroke="#fff4dc" stroke-opacity=".12" stroke-width="1"/>
+  <path d="M14 8v48M28 8v48M42 8v48M56 8v48M8 14h48M8 28h48M8 42h48" stroke="#fff4dc" stroke-opacity=".055" stroke-width="1"/>
+
+  <!-- raster input pixels -->
+  <rect x="12" y="14" width="8" height="8" rx="2" fill="#f5bd41"/>
+  <rect x="22" y="14" width="8" height="8" rx="2" fill="#ff5c1a"/>
+  <rect x="12" y="24" width="8" height="8" rx="2" fill="#fff4dc" fill-opacity=".72"/>
+  <rect x="22" y="24" width="8" height="8" rx="2" fill="#f5bd41" fill-opacity=".86"/>
+  <rect x="17" y="34" width="8" height="8" rx="2" fill="#ff5c1a" fill-opacity=".72"/>
+
+  <!-- vectorized output path: a sharp V with visible bezier handles/nodes -->
+  <path d="M24 16 C31 23 34 36 39 48 C43 36 48 25 55 15" fill="none" stroke="#11100e" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" opacity=".5"/>
+  <path d="M24 16 C31 23 34 36 39 48 C43 36 48 25 55 15" fill="none" stroke="url(#fire)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M30 25 39 48 49 25" fill="none" stroke="#76e6ff" stroke-opacity=".42" stroke-width="1.6" stroke-linecap="round"/>
+
+  <circle cx="24" cy="16" r="4" fill="#12100d" stroke="#f5bd41" stroke-width="2.5"/>
+  <circle cx="39" cy="48" r="4.3" fill="#12100d" stroke="#76e6ff" stroke-width="2.5"/>
+  <circle cx="55" cy="15" r="4" fill="#12100d" stroke="#76e6ff" stroke-width="2.5"/>
+  <circle cx="30" cy="25" r="1.7" fill="#fff4dc" fill-opacity=".9"/>
+  <circle cx="49" cy="25" r="1.7" fill="#fff4dc" fill-opacity=".9"/>
+</svg>
